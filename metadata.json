@@ -1,0 +1,6 @@
+{
+  "name": "DoMove",
+  "description": "DoMove - Sistema de consolidación de picking por placa de transporte (VT11 / Signatura), pedidos detallados por SKU (VL06), maestro de artículos y asignación de operarios pickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
